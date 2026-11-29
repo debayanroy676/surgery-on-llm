@@ -1,4 +1,4 @@
-# 🧠 LLM Neuro-Surgery 001
+# 🧠 LLM Neuro-Surgery
 
 **Cracking open a Llama 3.2 1B Instruct GGUF, rewiring one attention matrix with PyTorch, and watching the model shrug it off.**
 
