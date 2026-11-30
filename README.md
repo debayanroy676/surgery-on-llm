@@ -42,7 +42,7 @@
 
 ### 1. The disturbance is felt, and then absorbed
 
-![Propagation of the query-weight intervention across layers](assets/propagation.png)
+![Propagation of the query-weight intervention across layers](assets/propogation.png)
 
 The relative activation difference at the last token jumps to **0.28** after block 0 and peaks at **0.37** at layer 2. It then **decays steadily to about 0.22** by layer 10 and stays flat through layer 15. The network is dampening the perturbation as depth increases rather than amplifying it. The final bump to 0.31 at layer 16 is the output of the last (normalized) hidden state.
 
